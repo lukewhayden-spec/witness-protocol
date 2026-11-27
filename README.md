@@ -26,6 +26,7 @@ anyone, arbitrated by no one.
 - **[ref/vinc.js](ref/vinc.js)** — reference implementation: single file, zero dependencies, Node 18+
 - **[ref/test.js](ref/test.js)** — executable properties: `node ref/test.js` (17 assertions)
 - **[PLEDGE.md](PLEDGE.md)** — royalty-free patent pledge covering AU application 2026906417
+- **[skill/witness-protocol/SKILL.md](skill/witness-protocol/SKILL.md)** — free agent skill: lets Claude Code, Codex, Cursor and any SKILL.md agent register, delegate, witness and verify on a live registry
 
 ## Try it
 
